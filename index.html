@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="ball">●</span> CRICKET <b>ARENA</b></div>
+      <span class="tag">LOCAL TWO-PLAYER</span>
+    </header>
+
+    <section id="screen" class="screen">
+      <div class="hero">
+        <div class="eyebrow">WELCOME TO THE PITCH</div>
+        <h1>Every ball.<br><span>One big moment.</span></h1>
+        <p>A head-to-head cricket match. Pick your runs, outsmart your opponent and chase the win.</p>
+      </div>
+      <div class="panel">
+        <h2>Meet the players</h2>
+        <label for="player1">PLAYER 1</label>
+        <input id="player1" maxlength="18" placeholder="Enter first player's name" autocomplete="off">
+        <label for="player2">PLAYER 2</label>
+        <input id="player2" maxlength="18" placeholder="Enter second player's name" autocomplete="off">
+        <button id="startBtn" class="primary">START THE MATCH <span>→</span></button>
+        <p class="small">2 overs per innings · 2 wickets · Numbers 0–6</p>
+      </div>
+    </section>
+
+    <section id="game" class="screen hidden">
+      <div class="score-strip">
+        <div><small>INNINGS</small><strong id="inningsLabel">1 / 2</strong></div>
+        <div><small>SCORE</small><strong id="score">0/0</strong></div>
+        <div><small>OVERS</small><strong id="overs">0.0</strong></div>
+        <div><small>TARGET</small><strong id="target">—</strong></div>
+      </div>
+      <div class="match-card">
+        <div class="eyebrow" id="phase">MATCH IN PROGRESS</div>
+        <h1 id="turnTitle">Player batting</h1>
+        <p id="turnText">Choose your runs for this ball.</p>
+        <div class="versus">
+          <div class="player-card"><span class="role">BATTER</span><strong id="batterName">Player 1</strong></div>
+          <div class="vs">VS</div>
+          <div class="player-card"><span class="role">BOWLER</span><strong id="bowlerName">Player 2</strong></div>
+        </div>
+        <div id="choiceArea" class="choice-area"></div>
+        <div id="status" class="status" aria-live="polite">Waiting for the batter.</div>
+      </div>
+      <div class="scoreline">
+        <span id="scorelineText">Match ready</span>
+        <button id="restartBtn" class="quiet">Restart match</button>
+      </div>
+    </section>
+
+    <section id="result" class="screen hidden">
+      <div class="result-card">
+        <div class="trophy">🏆</div>
+        <div class="eyebrow">FULL TIME</div>
+        <h1 id="winner">Match finished</h1>
+        <p id="resultDetail"></p>
+        <div class="final-scores" id="finalScores"></div>
+        <button id="playAgain" class="primary">PLAY AGAIN ↻</button>
+      </div>
+    </section>
+    <footer>CRICKET ARENA <span>•</span> MADE FOR THE LOVE OF THE GAME</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
